@@ -1,0 +1,15 @@
+{
+  "name": "scrape1",
+  "version": "1.0.0",
+  "description": "a simple web scraper for testing",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "mj",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.34.0"
+  }
+}
